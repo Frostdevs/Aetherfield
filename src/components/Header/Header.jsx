@@ -4,14 +4,14 @@ import { Link } from "react-router-dom";
 
 const Header = () => {
   return (
-    <div className=" flex w-full justify-between align-middle p-5">
+    <div className=" flex w-full justify-between align-middle p-5 sticky top-0 bg-white z-50">
       <div>
         <img src={logo} alt="logo" />
       </div>
       <ul className=' flex font-["Radio Canada Big", sans-serif] gap-5 text-base '>
         <Link to="/">Product</Link>
         <Link to="/Journal">Journal</Link>
-        <Link to="/Article">About</Link>
+        <Link to="/About">About</Link>
         <Link to="/Careers">Careers</Link>
         <Link className=" flex align-middle gap-1 justify-center">
           Get started{" "}

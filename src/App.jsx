@@ -5,6 +5,7 @@ import {BrowserRouter, Routes, Route } from 'react-router-dom'
 import Article from './Pages/Article/Article'
 import Careers from './Pages/Careers/Careers'
 import Journal from './Pages/Journal/Journal'
+import About from './Pages/About/About'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -17,6 +18,7 @@ function App() {
   <Route path='/Article' element={<Article/>}/>
   <Route path='/Careers' element={<Careers/>}/>
   <Route path='/Journal' element={<Journal/>}/>
+  <Route path='/About' element={<About/>}/>
 
 </Routes>
 </BrowserRouter>
