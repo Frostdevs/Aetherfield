@@ -19,7 +19,7 @@ const Journal = () => {
     visible: {
       opacity: 1,
       transition: {
-        staggerChildren: 0.2, // delay between each card
+        staggerChildren: 0.2, 
       },
     },
   };
@@ -90,14 +90,14 @@ const Journal = () => {
     <div>
       <Header />
       <motion.div
-        className=" mx-auto place-self-center max-w-375 w-[96.875%]"
+        className=" mx-auto place-self-center max-w-375 w-[96.875%] mt-16"
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
       >
         <motion.img
           src={journalimg}
           alt="journal hero image"
-          className="w-full"
+          className="w-[95%] place-self-center max-w-375 mx-auto"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 3 }}

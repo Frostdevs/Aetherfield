@@ -24,7 +24,7 @@ const Landingpage = () => {
     <div>
       <section className=" h-screen w-full bg-linear-to-b from-[#A8D3FF] to-[#FFF4DF] relative">
         <Header />
-        <div className=" text-center w-257.5 mx-auto mt-20 justify-center align-middle flex flex-col">
+        <div className=" text-center w-257.5 mx-auto pt-35 justify-center align-middle flex flex-col">
           <h1 className=' font-["Source Serif 4", serif] text-[80px]/[100%]'>
             {" "}
             Sustainability insights,{" "}

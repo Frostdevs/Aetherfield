@@ -4,7 +4,14 @@ import { Link } from "react-router-dom";
 
 const Header = () => {
   return (
-    <div className=" flex w-full justify-between align-middle p-5 sticky top-0 bg-white z-50">
+    <div 
+      className=" flex w-full justify-between  p-5 fixed top-0  z-50 "
+      style={{
+        backgroundColor: 'rgba(255, 255, 255, 0.001)',
+        backdropFilter: 'blur(10px)',
+        WebkitBackdropFilter: 'blur(10px)'
+      }}
+    >
       <div>
         <img src={logo} alt="logo" />
       </div>
