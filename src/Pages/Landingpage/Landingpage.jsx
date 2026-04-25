@@ -128,16 +128,19 @@ const Landingpage = () => {
             icon={icon}
             para="We believe better decisions start with better data—measured, visible, and trusted."
             heading="Clarity drives action"
+            color='white'
           />
           <Card1
             icon={icon2}
             para="We build tools that help teams connect the dots between operations, impact, and accountability."
             heading="Sustainability is a systems problem"
+            color='white'
           />
           <Card1
             icon={icon3}
             para="We support real-world momentum—helping organizations move from ambition to measurable change."
             heading="Progress over perfection"
+            color='white'
           />
         </div>
       </section>
