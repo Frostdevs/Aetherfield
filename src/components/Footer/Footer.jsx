@@ -16,8 +16,8 @@ const Footer = () => {
         </nav>
         <p className=" font-['Source Serif Pro'] text-[20px] text-[#66640F]">© 2025  ·  All rights reserved</p>
       </div>
-      <div><img src={abstract} alt="design" className=" w-full"/></div>
-      <div><img src={Logocont} alt="logo" className=" w-full"/></div>
+      <div><img src={abstract} alt="design" className=" w-full h-70"/></div>
+      <div><img src={Logocont} alt="logo" className=" w-full h-51"/></div>
     </div>
   );
 };
