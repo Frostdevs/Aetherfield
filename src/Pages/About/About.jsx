@@ -21,12 +21,12 @@ const About = () => {
           </div>
           <div className="flex-1 flex justify-center items-center">
             <div className=" w-118.75 ml-16 align-middle">
-              <p className=" text-[#6C6C6C] text-[20px] font-normal font-['Source Serif Pro'] ">
+              <p className=" text-[#6C6C6C] text-[20px] font-normal" style={{ fontFamily: "'Source Serif Pro', serif" }}>
                 our mission
               </p>
               <h1
-                className=" text-[40px] font-medium font-['Radio Canada Big', sans-serif] mt-4 w-full"
-                style={{ letterSpacing: "-0.03em", lineHeight: "1" }}
+                className=" text-[40px] font-medium mt-4 w-full"
+                style={{ letterSpacing: "-0.03em", lineHeight: "1", fontFamily: "'Radio Canada Big', sans-serif" }}
               >
                 Climate action starts with better information. We help
                 organizations turn complex data into measurable, meaningful
@@ -40,7 +40,7 @@ const About = () => {
         </div>
       </section>
       <section>
-        <h1 className=" mt-30 text-center font-medium text-[40px] font-['Radio Canada Big', serif]">
+        <h1 className=" mt-30 text-center font-medium text-[40px]" style={{ fontFamily: "'Radio Canada Big', serif" }}>
           Our Values
         </h1>
         <div className=" grid grid-cols-3 gap-4 mt-10 w-[96.87%] max-w-375 mx-auto">
@@ -73,18 +73,18 @@ const About = () => {
           <div className=" flex-1 flex justify-center items-center">
             <div className=" w-133 mx-auto">
               <h4
-                className=" text-[20px] font-normal text-[#6C6C6C] font-['Source Serif Pro']"
-                style={{ lineHeight: "120%" }}
+                className=" text-[20px] font-normal text-[#6C6C6C]"
+                style={{ lineHeight: "120%", fontFamily: "'Source Serif Pro', serif" }}
               >
                 Founder’s story
               </h4>
               <h1
-                className=" text-[56px] font-medium font-['Radio Canada Big', serif] mt-2"
-                style={{ letterSpacing: "-0.03em", lineHeight: "1" }}
+                className=" text-[56px] font-medium mt-2"
+                style={{ letterSpacing: "-0.03em", lineHeight: "1", fontFamily: "'Radio Canada Big', serif" }}
               >
                 Eunji Park
               </h1>
-              <p className=" text-[20px] font-normal font-['Source Serif Pro'] mt-14">
+              <p className=" text-[20px] font-normal mt-14" style={{ fontFamily: "'Source Serif Pro', serif" }}>
                 Eunji founded Aetherfield with one goal: to help companies take
                 climate action without waiting for a perfect plan. With a
                 background in environmental systems and software design, she’s

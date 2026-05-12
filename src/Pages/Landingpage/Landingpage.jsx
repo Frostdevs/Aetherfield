@@ -25,14 +25,14 @@ const Landingpage = () => {
       <section className=" h-screen w-full bg-linear-to-b from-[#A8D3FF] to-[#FFF4DF] relative">
         <Header />
         <div className=" text-center w-257.5 mx-auto pt-35 justify-center align-middle flex flex-col">
-          <h1 className=' font-["Source Serif 4", serif] text-[80px]/[100%]'>
+          <h1 className=' text-[80px]/[100%]' style={{ fontFamily: "'Source Serif 4', serif" }}>
             {" "}
             Sustainability insights,{" "}
           </h1>
-          <span className=' font-["Radio Canada Big", sans-serif] text-[80px]/[100%] font-semibold mt-0'>
+          <span className=' text-[80px]/[100%] font-semibold mt-0' style={{ fontFamily: "'Radio Canada Big', sans-serif" }}>
             built for business
           </span>
-          <p className=" font-['Source Serif 4', serif] text-[20px]/[120%] mt-4">
+          <p className=" text-[20px]/[120%] mt-4" style={{ fontFamily: "'Source Serif 4', serif" }}>
             {" "}
             Track impact, reduce emissions, and accelerate progress—with clarity
             and confidence.
@@ -47,7 +47,7 @@ const Landingpage = () => {
         <img src={Hero} alt="" />
       </div>
       <section className=" mt-[210.65px] py-30 w-full">
-        <h2 className=" font-['Radio Canada Big', sans-serif] text-[40px]/[100%] font-medium w-153 text-center mx-auto">
+        <h2 className=" text-[40px]/[100%] font-medium w-153 text-center mx-auto" style={{ fontFamily: "'Radio Canada Big', sans-serif" }}>
           Everything you need to measure, model, and act on sustainability
         </h2>
         <div className=" flex  mt-10 mx-auto justify-between w-[79%] gap-10">
@@ -57,53 +57,53 @@ const Landingpage = () => {
           <div className=" w-[60%]">
             <div className=" py-6 border-t border-t-[#DBE0EC] border-solid w-full">
               <div className=" flex w-full justify-between">
-                <p className=" font-medium font-['Radio Canada Big', sans-serif] text-[20px]">
+                <p className=" font-medium text-[20px]" style={{ fontFamily: "'Radio Canada Big', sans-serif" }}>
                   Track
                 </p>{" "}
-                <span className=' font-["Geist Mono", monospace] text-[14px] text-[#6C6C6C]'>
+                <span className=' text-[14px] text-[#6C6C6C]' style={{ fontFamily: "'Geist Mono', monospace" }}>
                   001
                 </span>
               </div>
-              <p className=' font-["Source Serif 4", serif] text-[20px]'>
+              <p className=' text-[20px]' style={{ fontFamily: "'Source Serif 4', serif" }}>
                 Emissions, energy, and waste across your value chain
               </p>
             </div>
             <div className=" py-6 border-t border-t-[#DBE0EC] border-solid">
               <div className=" flex w-full justify-between">
-                <p className=" font-medium font-['Radio Canada Big', sans-serif] text-[20px]">
+                <p className=" font-medium text-[20px]" style={{ fontFamily: "'Radio Canada Big', sans-serif" }}>
                   Model
                 </p>{" "}
-                <span className=' font-["Geist Mono", monospace] text-[14px] text-[#6C6C6C]'>
+                <span className=' text-[14px] text-[#6C6C6C]' style={{ fontFamily: "'Geist Mono', monospace" }}>
                   002
                 </span>
               </div>
-              <p className=' font-["Source Serif 4", serif] text-[20px]'>
+              <p className=' text-[20px]' style={{ fontFamily: "'Source Serif 4', serif" }}>
                 Forecast performance and goal alignment
               </p>
             </div>
             <div className=" py-6 border-t border-t-[#DBE0EC] border-solid">
               <div className=" flex w-full justify-between">
-                <p className=" font-medium font-['Radio Canada Big', sans-serif] text-[20px]">
+                <p className=" font-medium text-[20px]" style={{ fontFamily: "'Radio Canada Big', sans-serif" }}>
                   Report
                 </p>{" "}
-                <span className=' font-["Geist Mono", monospace] text-[14px] text-[#6C6C6C]'>
+                <span className=' text-[14px] text-[#6C6C6C]' style={{ fontFamily: "'Geist Mono', monospace" }}>
                   003
                 </span>
               </div>
-              <p className=' font-["Source Serif 4", serif] text-[20px]'>
+              <p className=' text-[20px]' style={{ fontFamily: "'Source Serif 4', serif" }}>
                 Generate ESG disclosures, automate frameworks
               </p>
             </div>
             <div className=" py-6 border-y border-y-[#DBE0EC] border-solid">
               <div className=" flex w-full justify-between">
-                <p className=" font-medium font-['Radio Canada Big', sans-serif] text-[20px]">
+                <p className=" font-medium text-[20px]" style={{ fontFamily: "'Radio Canada Big', sans-serif" }}>
                   Act
                 </p>{" "}
-                <span className=' font-["Geist Mono", monospace] text-[14px] text-[#6C6C6C]'>
+                <span className=' text-[14px] text-[#6C6C6C]' style={{ fontFamily: "'Geist Mono', monospace" }}>
                   004
                 </span>
               </div>
-              <p className=' font-["Source Serif 4", serif] text-[20px]'>
+              <p className=' text-[20px]' style={{ fontFamily: "'Source Serif 4', serif" }}>
                 Surface insights and operational next steps
               </p>
             </div>
@@ -117,9 +117,9 @@ const Landingpage = () => {
         className=" mt-30 py-30 w-full max-w-7xl bg-cover bg-center mx-auto"
         style={{ backgroundImage: `url(${abstract})` }}
       >
-        <h1 className=' font-["Source Serif 4", serif] text-[80px]/[100%] w-200 text-center mx-auto'>
+        <h1 className=' text-[80px]/[100%] w-200 text-center mx-auto' style={{ fontFamily: "'Source Serif 4', serif" }}>
           Built for clarity{" "}
-          <span className=' font-["Radio Canada Big", sans-serif] text-[80px]/[100%] font-semibold'>
+          <span className=' text-[80px]/[100%] font-semibold' style={{ fontFamily: "'Radio Canada Big', sans-serif" }}>
             Designed for action
           </span>
         </h1>
@@ -151,7 +151,7 @@ const Landingpage = () => {
             <h3 className=" font-['Radio Canada Big', serif] font-medium text-[20px]">
               Why Acme Inc chose Aetherfield
             </h3>
-            <p className=" font-['Source Serif 4', serif] text-[18px] mt-4 mb-8">
+            <p className=" text-[18px] mt-4 mb-8" style={{ fontFamily: "'Source Serif 4', serif" }}>
               With fragmented data and growing reporting pressure, Acme turned
               to Aetherfield to streamline their ESG workflows. The result?
               Faster decisions, fewer spreadsheets, and 34% more coverage.
@@ -162,7 +162,7 @@ const Landingpage = () => {
       </section>
       <section className=" flex align-middle justify-center relative">
         <div className=" w-155">
-          <h2 className=' font-["Radio Canada Big", sans-serif] text-[40px]/[100%] font-medium text-center'>
+          <h2 className=' text-[40px]/[100%] font-medium text-center' style={{ fontFamily: "'Radio Canada Big', sans-serif" }}>
             From the journal
           </h2>
           <div className=" mt-10 mb-6">
@@ -201,13 +201,13 @@ const Landingpage = () => {
           </div>
           <div className=" flex flex-col gap-14 self-center w-full max-w-185.5 px-26.25">
             <img src={qoute} alt="" className=" h-5 w-6 "/>
-            <h4 className='font-["Radio Canada Big", sans-serif] text-[40px]/[100%] font-medium w-full'>
+            <h4 className=' text-[40px]/[100%] font-medium w-full' style={{ fontFamily: "'Radio Canada Big', sans-serif" }}>
               We finally moved past spreadsheets and guesswork. Now we have real
               data to guide real decisions.
             </h4>
             <div>
-              <h5 className='font-["Radio Canada Big", sans-serif] text-[20px]/[100%] font-medium'>Elliot Williams</h5>
-              <p className='font-["Source Serif Pro"] text-[20px] text-[#6C6C6C]'>Head of Sustainability, Flux Materials</p>
+              <h5 className=' text-[20px]/[100%] font-medium' style={{ fontFamily: "'Radio Canada Big', sans-serif" }}>Elliot Williams</h5>
+              <p className=' text-[20px] text-[#6C6C6C]' style={{ fontFamily: "'Source Serif Pro', serif" }}>Head of Sustainability, Flux Materials</p>
             </div>
           </div>
         </div>

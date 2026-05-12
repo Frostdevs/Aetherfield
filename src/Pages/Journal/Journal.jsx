@@ -104,7 +104,7 @@ const Journal = () => {
         />
       </motion.div>
       <div className=" pt-20  max-w-385 w-[96.875%] mx-auto">
-        <h2 className=' text-center font-["Radio Canada Big", sans-serif] text-[40px]/[100%] font-medium'>
+        <h2 className=' text-center text-[40px]/[100%] font-medium' style={{ fontFamily: "'Radio Canada Big', sans-serif" }}>
           Latest articles
         </h2>
         <motion.div
